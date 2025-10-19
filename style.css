@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+main{
+     font-family: "Roboto", sans-serif;
+     margin: 100px;
+    
+}
+
+h1{
+     font-family: "Roboto Slab", serif;
+     font-weight: 700;
+     font-size: 55px;
+     line-height: 101%;
+}
+.about{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: space-between;
+    align-items: center;
+    gap: 300px;
+    img{
+        width: 290px;
+        height: 302px;
+    }
+    p{
+        font-size: 24px;
+        line-height: 150%;
+        font-weight: 400;
+    }
+}
+.left{
+    width: 662px;
+}
+.bottom{
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    align-items: center;
+
+    
+    img{
+        width: 222px;
+        height: 194px;
+    }
+    h4{
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 130%;
+        margin-bottom: 10px;
+    }
+    p{
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 130%;
+        margin: 0px;
+        width: 150px;
+    }
+}
+section{
+    display: grid;
+    grid-template-columns: repeat(3,260px);
+    margin-left: 150px;
+}
+
+@media (max-width:834px) {
+    h1{
+        font-size: 32px;
+    }
+    .left{
+      width: 383px;
+    }
+    .about{
+        gap: 150px;
+      img{
+        width: 164px;
+        height: 165px;
+       }
+       p{
+        font-size: 14px;
+        }
+    }
+    .bottom {
+        display: grid;
+        grid-template-columns: 1fr;
+        img{
+            display: none;
+        }
+        h4{
+        font-size: 15px;
+       }
+       p{
+        font-size: 11px;
+        width: 87px;
+       }
+    }
+    section{
+        margin-left: 0px;
+        display: grid;
+        grid-template-columns: repeat(3,140px);
+    }
+}
+@media (max-width:375px) {
+    h1{
+        font-size: 26px;
+        width: 215px;
+    }
+    .left p{
+        width: 308px;
+    }
+    .about{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap:50px;
+    }
+     .bottom {
+        display: grid;
+        grid-template-columns: 1fr;
+        img{
+            display: none;
+        }
+        h4{
+        font-size: 15px;
+       }
+       p{
+        font-size: 10px;
+        width: 87px;
+       }
+    }
+     section{
+        margin-left: 0px;
+        display: flex;
+        width: 250px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        
+    }
+}
+
